@@ -4,8 +4,8 @@
 
 Name: consul_exporter
 Version: 0.13.0
-Release: 1%{?dist}
-Summary: Consul stats exporter for Prometheus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for Consul service health metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/consul_exporter
 
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Sun Apr 05 2026 Ivan Garcia <igarcia@cloudox.org> - 0.13.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.13.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Normalize spec summary and changelog
+* Sun Apr 05 2026 Ivan Garcia <igarcia@cloudox.org> - 0.13.0-1
 - Initial packaging for the 0.13.0 branch
